@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineYork Studio - Karate Kid: Legends</title>
+    <style>
+      body {
+        background-image: url("../img/karate.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        margin: 0;
+        font-family: Arial, sans-serif;
+        color: white;
+        text-align: center;
+      }
+
+      /* Estilos del encabezado */
+      .encabezado {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background-color: rgba(0, 0, 0, 0.7);
+        padding: 20px 30px;
+        border-radius: 10px;
+      }
+
+      .encabezado h1 {
+        font-size: 38px;
+        margin: 0;
+        letter-spacing: 2px;
+      }
+
+      .encabezado a {
+        text-decoration: none;
+        color: white;
+      }
+
+      .categorias {
+        display: flex;
+        gap: 20px;
+      }
+
+      .categorias a {
+        color: white;
+        text-decoration: none;
+        font-size: 20px;
+        padding: 5px 15px;
+        border-radius: 5px;
+        transition: background 0.3s ease;
+      }
+
+      .categorias a:hover {
+        background: rgba(255, 255, 255, 0.3);
+      }
+
+      /* Título de la película */
+      h1.estilos-titulo {
+        margin-top: 40px;
+        font-size: 30px;
+        font-weight: bold;
+        text-transform: uppercase;
+        border-bottom: 2px solid white;
+        display: inline-block;
+        padding-bottom: 5px;
+      }
+
+      /* Contenedor principal */
+      .contenido-pelicula {
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        max-width: 80%;
+        margin: 40px auto;
+        text-align: left;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+
+      /* Imagen alineada a la izquierda */
+      .contenido-pelicula img {
+        width: 30%;
+        height: auto;
+        border-radius: 10px;
+        border: 2px solid #ddd;
+        flex-shrink: 0;
+      }
+
+      /* Texto de la sinopsis */
+      .sinopsis {
+        max-width: 60%;
+        flex-grow: 1;
+        background: rgba(0, 0, 0, 0.6);
+        border-radius: 10px;
+      }
+
+      .sinopsis p {
+        font-size: 18px;
+        line-height: 1.6;
+      }
+
+      /* Tráiler */
+      .trailer {
+        width: 100%;
+        margin-top: 20px;
+        text-align: center;
+      }
+
+      .trailer iframe {
+        width: 80%;
+        max-width: 560px;
+        height: 315px;
+        border-radius: 10px;
+      }
+
+      /* Footer */
+      .contenido {
+        margin: 30px auto;
+        max-width: 60%;
+        background: rgba(0, 0, 0, 0.6);
+        padding: 20px;
+        border-radius: 10px;
+      }
+
+      .contenido p {
+        font-size: 18px;
+        line-height: 1.6;
+      }
+
+      .contenido p strong {
+        color: #f8c200;
+      }
+
+      /* Responsividad */
+      @media (max-width: 768px) {
+        .contenido-pelicula {
+          flex-direction: column;
+          align-items: center;
+          text-align: center;
+        }
+
+        .contenido-pelicula img {
+          width: 80%;
+        }
+
+        .sinopsis {
+          max-width: 90%;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="encabezado">
+      <a href="../index.html">
+        <h1>CineYork Studio</h1>
+      </a>
+      <div class="categorias">
+        <a href="../Accion.html">Acción</a>
+        <a href="../Comedia.html">Comedia</a>
+        <a href="../Terror.html">Terror</a>
+        <a href="../estrenos.html">Estrenos</a>
+        <a href="../pronto.html">pronto</a>
+        <a href="../contacto.html">Contacto</a>
+      </div>
+    </div>
+
+    <h1 class="estilos-titulo">Karate Kid: Legends</h1>
+
+    <div class="contenido-pelicula">
+      <img src="../img/karate.png" alt="Karate Kid: Legends" />
+      <div class="sinopsis">
+        <p><strong></strong></p>
+        <p>
+          "Karate Kid: Legends" reúne a Jackie Chan y Ralph Macchio en sus
+          icónicos roles de Mr. Han y Daniel LaRusso, respectivamente. La
+          historia sigue a Li Fong, un joven prodigio del kung fu interpretado
+          por Ben Wang, que se muda de Beijing a Nueva York tras una tragedia
+          familiar. Con la ayuda de Mr. Han y LaRusso, Li aprende a fusionar
+          estilos de kung fu y karate para enfrentar desafíos en su nueva vida.
+          La película se estrenará el 30 de mayo de 2025.
+        </p>
+      </div>
+    </div>
+
+    <div class="trailer">
+      <h2>Tráiler</h2>
+      <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/uPzOyzsnmio"
+        frameborder="0"
+        allowfullscreen
+      ></iframe>
+    </div>
+
+    <div class="contenido">
+      <p>
+        <strong>Aviso de Derechos de Autor</strong>
+
+        © 2025 CineYork Studio. Todos los derechos reservados. Este sitio web y
+        su contenido, incluyendo pero no limitado a imágenes, textos, logotipos,
+        gráficos, videos y elementos de diseño, están protegidos por las leyes
+        de derechos de autor y propiedad intelectual. Cualquier reproducción,
+        distribución, modificación o uso no autorizado de cualquier material de
+        este sitio sin el consentimiento expreso de CineYork Studio está
+        estrictamente prohibido. Las marcas, nombres comerciales y logotipos
+        exhibidos en este sitio son propiedad de CineYork Studio o de sus
+        respectivos titulares y están protegidos por las leyes de propiedad
+        intelectual aplicables. Para consultas o permisos de uso, contáctenos a
+        través de nuestro correo oficial. <br />
+        © 2025 CineYork Studio. Todos los derechos reservados.
+      </p>
+    </div>
+  </body>
+</html>

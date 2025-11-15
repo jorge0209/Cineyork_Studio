@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - CineYork Studio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="img/logo.png" alt="CineYork Studio">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="Comedia.html">Comedia</a></li>
+                    <li><a href="Accion.html">Acción</a></li>
+                    <li><a href="Terror.html">Terror</a></li>
+                    <li><a href="estrenos.html">Estrenos</a></li>
+                    <li><a href="pronto.html">pronto</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    
+                    
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <section class="banner">
+        <img src="img/banner1.png" alt="">
+        <div class="banner-text">
+            <h1>Las Mejores Películas en Cartelera</h1>
+            <p>Compra tus boletos ahora y disfruta con tu novia, moza, o amante</p>
+            <a href="estrenos.html" class="btn">Ver Estrenos disponibles</a>
+        </div>
+    </section>
+
+    <main>
+        <section class="peliculas">
+            <h2>Películas en Cartelera</h2>
+            <div class="grid">
+                <div class="pelicula">
+                    <a href="/paginas/Captain.html">
+                        <img src="img/capitan_america.png" alt="Capitan America">
+                        <h3>Captain America: Brave New World</h3>
+                    </a>
+                    
+                </div>
+                <div class="pelicula">
+                    <a href="/paginas/scary_movie.html">
+                        <img src="img/scary_movie2.png" alt="Otra pelicula de miedo">
+                        <h3>Scary Movie 2</h3>
+                    </a>
+                    
+                </div>
+                <div class="pelicula">
+                    <a href="/paginas/exorcista_papa.html">
+                        <img src="img/exorcista_papa.png" alt="El exorcista del Papa">
+                        <h3>El exorcista del Papa</h3>
+                    </a>
+                    
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="footer-container">
+            <p>&copy; Todos los derechos reservados para CineYork Studio – Inspirado en los grandes estudios de cine.</p>
+            <ul class="social">
+                <li><a href="#"><img src="img/facebook.png" alt="Facebook"></a></li>
+                <li><a href="#"><img src="img/twitter.png" alt="Twitter"></a></li>
+                <li><a href="#"><img src="img/instagram.png" alt="Instagram"></a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <div id="modal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <span class="close" onclick="cerrarModal()">&times;</span>
+            <h2 id="modalTitulo"></h2>
+            <iframe id="modalTrailer" width="560" height="315" src="" frameborder="0" allowfullscreen></iframe>
+            <p id="modalSinopsis"></p>
+        </div>
+    </div>
+
+    <script>
+        function mostrarTrailer(titulo, trailer, sinopsis) {
+            document.getElementById("modalTitulo").innerText = titulo;
+            document.getElementById("modalSinopsis").innerText = sinopsis;
+            document.getElementById("modalTrailer").src = trailer;
+            document.getElementById("modal").style.display = "block";
+        }
+        function cerrarModal() {
+            document.getElementById("modal").style.display = "none";
+            document.getElementById("modalTrailer").src = "";
+        }
+    </script>
+</body>
+</html>
